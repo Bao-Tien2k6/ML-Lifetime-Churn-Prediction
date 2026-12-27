@@ -1,0 +1,26 @@
+# Tested on Python 3.13 (notebooks were originally run on Python 3.12.6).
+#
+#   python -m venv .venv
+#   source .venv/bin/activate        # Windows: .venv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# Run the notebooks from inside model/ (they read ../data/*.csv).
+
+# Data handling and plotting
+numpy==2.2.0
+pandas==2.2.3
+scipy==1.14.1
+matplotlib==3.10.3
+seaborn==0.13.2
+
+# Churn classifier (churn_prediction.ipynb), RFM clustering (clv_foundations.ipynb)
+scikit-learn==1.6.0
+xgboost==3.4.1
+shap==0.54.1
+
+# BG/NBD purchase model (bg_nbd.ipynb) and survival analysis (survival_analysis.ipynb)
+Lifetimes==0.11.3
+lifelines==0.30.3
+
+# Running the notebooks
+ipykernel==7.4.0
