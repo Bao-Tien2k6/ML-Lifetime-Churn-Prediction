@@ -13,6 +13,11 @@ scipy==1.14.1
 matplotlib==3.10.3
 seaborn==0.13.2
 
+# Feature interpretation
+catboost==1.2.10
+lightgb==4.7.0
+optuna==2.2.0
+
 # Churn classifier (churn_prediction.ipynb), RFM clustering (clv_foundations.ipynb)
 scikit-learn==1.6.0
 xgboost==3.4.1
